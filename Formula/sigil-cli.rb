@@ -3,8 +3,8 @@ require "language/node"
 class SigilCli < Formula
   desc "Local-first project memory and governance engine for AI-assisted development"
   homepage "https://github.com/LeistraJ/sigil"
-  url "https://registry.npmjs.org/@leistraj/sigil/-/sigil-0.1.6.tgz"
-  sha256 "1a3f79ea2143f43a8d90a628b2237e45c680d6f652fb36e49e89f42cc8a92289"
+  url "https://registry.npmjs.org/@leistraj/sigil/-/sigil-0.1.7.tgz"
+  sha256 "0775dd26064021316db71ddb66ab56b0810914a3b7f90f736aa320e45a60cde2"
   license "MIT"
 
   depends_on "node"
